@@ -5,7 +5,7 @@ lua54 'yes'
 name 'rps_jobscreator'
 author 'RPScripts'
 description 'Jobs Creator Lite: create and edit jobs in the game, without a restart. ESX, QBCore and Qbox.'
-version '0.9.0'
+version '0.9.1'
 repository 'https://github.com/rpScripts/fivem-jobs-creator'
 
 shared_scripts {

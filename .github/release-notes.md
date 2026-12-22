@@ -1,9 +1,6 @@
-First public beta of the free FiveM Jobs Creator for ESX, QBCore and Qbox.
+The menu now says that Jobs Creator Pro is available. Nothing else changed since 0.9.0, so your jobs and settings stay.
 
-- Create, edit and delete jobs and grades in the game, without a restart
-- Duty, storage, garage and wardrobe zones, map blips and NPCs
-- Marker, ox_target or qb-target
-- Setup check, menu in five languages
+**Update:** replace the folder `rps_jobscreator` and restart the server. Keep your own `config.lua` if you changed it.
 
 Tested on real FXServers with ESX 1.16, QBCore and Qbox 1.24, and the menu in a browser. The test in the game client is
 not finished yet, so try it on a test server first and report what you find under Issues.
