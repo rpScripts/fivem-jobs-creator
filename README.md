@@ -40,7 +40,7 @@ The database table is created by itself.
 
 ## Lite and Pro
 
-| | Lite (free, MIT) | Pro (coming soon) |
+| | Lite (free, MIT) | [Pro (beta)](https://rpscripts.net/shop/jobs-creator-pro/?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator) |
 |---|:---:|:---:|
 | Create, edit and delete jobs and grades in the game | ✓ | ✓ |
 | Duty, storage, garage, wardrobe, blips, NPCs | ✓ | ✓ |
