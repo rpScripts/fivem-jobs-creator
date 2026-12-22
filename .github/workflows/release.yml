@@ -1,0 +1,21 @@
+# A tag like v0.9.0 publishes the resource as a ZIP: one folder, ready for resources/.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and publish the ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          grep -q "^version '${TAG#v}'" fxmanifest.lua
+          zip="rps_jobscreator-lite-${TAG#v}.zip"
+          git archive --format=zip --prefix=rps_jobscreator/ -o "$zip" HEAD
+          gh release create "$TAG" "$zip" --verify-tag --title "Jobs Creator Lite ${TAG#v}" --notes-file .github/release-notes.md
