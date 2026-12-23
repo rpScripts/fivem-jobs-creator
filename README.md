@@ -3,6 +3,9 @@
 Create and edit jobs **in the game**: grades, salaries, duty, storage, garages and wardrobes. Saved jobs are live at
 once, without a server restart and without editing a config file.
 
+**[Try the menu in your browser](https://jobs-creator.com/demo?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator)** ·
+[Docs](https://jobs-creator.com/docs?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator)
+
 ![Zones of a job in the menu](docs/zones.png)
 
 - One script for **ESX, QBCore and Qbox**. The framework is detected.
@@ -56,7 +59,8 @@ Pro reads the same table, so nothing is lost when you switch.
 
 ![Crafting recipes in the menu of Pro](docs/pro-zones.png)
 
-No game at hand? The free [Jobs Creator in the browser](https://rpscripts.net/tools/jobs-creator/?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator)
+Compare both in the [demo](https://jobs-creator.com/demo?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator)
+before you decide. No game at hand? The free [map editor](https://rpscripts.net/tools/jobs-creator/?utm_source=github&utm_medium=referral&utm_campaign=jobs-creator)
 places zones on a map and builds a finished resource for one job.
 
 ## Questions
